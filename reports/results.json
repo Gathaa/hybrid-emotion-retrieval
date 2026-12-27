@@ -1,0 +1,163 @@
+{
+  "sizes": {
+    "train": 35939,
+    "dev": 4548,
+    "test": 4590
+  },
+  "leaking_rows_removed": 369,
+  "taxonomies": {
+    "emotion": {
+      "classes": 28,
+      "methods": {
+        "majority": {
+          "macro_f1": 0.0185,
+          "accuracy": 0.3499,
+          "settings": {}
+        },
+        "bm25": {
+          "macro_f1": 0.3625,
+          "accuracy": 0.5203,
+          "settings": {
+            "k": 40,
+            "balance": 0.25
+          }
+        },
+        "dense": {
+          "macro_f1": 0.2536,
+          "accuracy": 0.4606,
+          "settings": {
+            "k": 80,
+            "balance": 0.5
+          }
+        },
+        "hybrid": {
+          "macro_f1": 0.3732,
+          "accuracy": 0.5065,
+          "settings": {
+            "k": 80,
+            "balance": 0.5,
+            "lexical_weight": 0.7
+          }
+        },
+        "logistic_regression": {
+          "macro_f1": 0.4137,
+          "accuracy": 0.4634,
+          "settings": {
+            "C": 3.0
+          }
+        }
+      },
+      "hybrid_vs": "bm25",
+      "hybrid_gain_ci95": [
+        -0.0147,
+        0.0393
+      ],
+      "hybrid_vs_logreg_ci95": [
+        -0.0609,
+        -0.019
+      ]
+    },
+    "ekman": {
+      "classes": 7,
+      "methods": {
+        "majority": {
+          "macro_f1": 0.0741,
+          "accuracy": 0.3499,
+          "settings": {}
+        },
+        "bm25": {
+          "macro_f1": 0.5021,
+          "accuracy": 0.5734,
+          "settings": {
+            "k": 80,
+            "balance": 0.5
+          }
+        },
+        "dense": {
+          "macro_f1": 0.3206,
+          "accuracy": 0.5277,
+          "settings": {
+            "k": 80,
+            "balance": 0.5
+          }
+        },
+        "hybrid": {
+          "macro_f1": 0.4982,
+          "accuracy": 0.5776,
+          "settings": {
+            "k": 80,
+            "balance": 0.5,
+            "lexical_weight": 0.7
+          }
+        },
+        "logistic_regression": {
+          "macro_f1": 0.5516,
+          "accuracy": 0.6089,
+          "settings": {
+            "C": 3.0
+          }
+        }
+      },
+      "hybrid_vs": "bm25",
+      "hybrid_gain_ci95": [
+        -0.0159,
+        0.0071
+      ],
+      "hybrid_vs_logreg_ci95": [
+        -0.075,
+        -0.0336
+      ]
+    },
+    "sentiment": {
+      "classes": 4,
+      "methods": {
+        "majority": {
+          "macro_f1": 0.1296,
+          "accuracy": 0.3499,
+          "settings": {}
+        },
+        "bm25": {
+          "macro_f1": 0.5306,
+          "accuracy": 0.5852,
+          "settings": {
+            "k": 80,
+            "balance": 0.5
+          }
+        },
+        "dense": {
+          "macro_f1": 0.4872,
+          "accuracy": 0.5331,
+          "settings": {
+            "k": 80,
+            "balance": 0.75
+          }
+        },
+        "hybrid": {
+          "macro_f1": 0.5332,
+          "accuracy": 0.5869,
+          "settings": {
+            "k": 80,
+            "balance": 0.5,
+            "lexical_weight": 0.7
+          }
+        },
+        "logistic_regression": {
+          "macro_f1": 0.6016,
+          "accuracy": 0.6366,
+          "settings": {
+            "C": 1.0
+          }
+        }
+      },
+      "hybrid_vs": "bm25",
+      "hybrid_gain_ci95": [
+        -0.0061,
+        0.0124
+      ],
+      "hybrid_vs_logreg_ci95": [
+        -0.0835,
+        -0.0534
+      ]
+    }
+  }
+}
